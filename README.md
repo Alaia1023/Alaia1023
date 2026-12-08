@@ -1,6 +1,6 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="assets/monkeyverse-jungle.png" width="100%" alt="Welcome to MONKEYVERSE">
+<img src="assets/monkeyverse-jungle.png" width="100%" alt="Welcome to MONKEYVERSE">
 
 # 🌿 MONKEYVERSE
 
@@ -10,7 +10,7 @@
 
 [Explore the Jungle](#meet-the-residents) · [My Projects](#my-projects) · [About Me](#about-me)
 
-\</div>
+</div>
 
 ---
 
@@ -76,10 +76,10 @@ AI student passionate about building intelligent applications and exploring the 
 
 I believe the best projects combine technology, creativity and curiosity.
 
-\<div align="center">
+<div align="center">
 
 ### 🌴 STAY WILD. STAY CURIOUS.
 
 **Welcome to MONKEYVERSE.** 🐒
 
-\</div>
+</div>
